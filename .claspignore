@@ -1,0 +1,4 @@
+**/**
+!apps-script/**
+apps-script/src/**
+apps-script/.clasp.json.example

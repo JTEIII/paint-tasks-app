@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-e2e/
+dist-preview/
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.DS_Store
+.env
+.env.*
+!.env.example
+!.env.e2e
+*.local
+apps-script/.clasp.json
+.clasp.json

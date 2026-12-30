@@ -1,0 +1,302 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe6;
+  --ink: #1c1915;
+  --muted: #5c564c;
+  --card: #fffdf8;
+  --line: #d9d0c1;
+  --blue: #1f4e79;
+  --blue-ink: #ffffff;
+  --red: #9b2c2c;
+  --done: #8a847a;
+  --done-bg: #ece7de;
+  --shadow: 0 1px 0 rgba(28, 25, 21, 0.06);
+  --tap: 52px;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+body {
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom)
+    env(safe-area-inset-left);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+#app {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  padding: 12px 14px 28px;
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.brand {
+  margin: 0;
+  font-size: 1.55rem;
+  letter-spacing: -0.03em;
+}
+
+.who {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.row-actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  min-height: var(--tap);
+  min-width: var(--tap);
+  border: 0;
+  border-radius: 14px;
+  padding: 0 14px;
+  background: var(--blue);
+  color: var(--blue-ink);
+  font-weight: 650;
+}
+
+button.ghost {
+  background: transparent;
+  color: var(--blue);
+  border: 2px solid var(--blue);
+}
+
+button.plain {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+button:disabled {
+  opacity: 0.55;
+}
+
+.banner {
+  background: #f8e8e4;
+  color: var(--red);
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  font-weight: 650;
+}
+
+.banner button {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.house-list,
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.house-card,
+.task-card {
+  width: 100%;
+  text-align: left;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  padding: 14px;
+  min-height: 76px;
+}
+
+.house-card h2,
+.task-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+}
+
+.counts {
+  display: flex;
+  gap: 14px;
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+.task-card.done {
+  background: var(--done-bg);
+  color: var(--done);
+}
+
+.task-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: baseline;
+}
+
+.pct {
+  font-size: 1.8rem;
+  font-weight: 750;
+  letter-spacing: -0.04em;
+}
+
+.paint {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+}
+
+.deadline {
+  margin: 8px 0 0;
+  font-weight: 650;
+}
+
+.deadline.overdue {
+  color: var(--red);
+}
+
+.notes {
+  margin: 8px 0 0;
+  white-space: pre-wrap;
+  color: var(--muted);
+}
+
+.done-toggle {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.panel {
+  position: fixed;
+  inset: 0;
+  background: rgba(28, 25, 21, 0.35);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 12px;
+  z-index: 5;
+}
+
+.sheet {
+  width: min(480px, 100%);
+  background: var(--bg);
+  border-radius: 20px 20px 12px 12px;
+  padding: 16px 14px 18px;
+  max-height: 92dvh;
+  overflow: auto;
+}
+
+.pct-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+
+.pct-grid button {
+  min-height: 64px;
+  padding: 0;
+  font-size: 1.05rem;
+}
+
+.pct-grid button.current {
+  outline: 3px solid #0f2c46;
+}
+
+label {
+  display: block;
+  font-weight: 650;
+  margin: 10px 0 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  min-height: var(--tap);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--card);
+  color: var(--ink);
+}
+
+textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.pin-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.pin-pad button {
+  min-height: 64px;
+  font-size: 1.4rem;
+}
+
+.pin-dots {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.pin-dots span {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--blue);
+}
+
+.pin-dots span.on {
+  background: var(--blue);
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.pull {
+  display: none;
+  text-align: center;
+  color: var(--muted);
+  min-height: 0;
+  overflow: hidden;
+}
+
+.pull.show {
+  display: block;
+  min-height: 28px;
+  padding: 6px 0;
+}

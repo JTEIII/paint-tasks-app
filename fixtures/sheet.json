@@ -1,0 +1,83 @@
+{
+  "sheets": [
+    {
+      "name": "Example Ave",
+      "values": [
+        ["Open", 3, "Done", 1],
+        ["Task", "Who", "% done", "Paint", "Deadline", "Added", "Payroll line", "Done date", "Notes"],
+        ["Living room walls", "Painter A", 0.5, "Walls: Cashmere eggshell · Example White SW 0000 | Ceilings: flat Example White SW 0000", "9/24/2026", "2026-09-01", "", "", "Primer done"],
+        ["Hall bath", "Painter B", 0, "Walls: satin · Sample Gray SW 0000", "2026-09-29", "9/20/2026", "", "", ""],
+        ["Exterior trim", "Painter A", 0.25, "Trim: semi-gloss · Example White SW 0000 | Door: Example Black SW 0000", "10/2/2026", "2026-09-18", "", "", ""],
+        ["Garage ceiling", "Painter B", 1, "Ceilings: flat Example White SW 0000", "9/10/2026", "9/1/2026", "", "9/12/2026", "Finished"],
+        ["", "", "", "", "", "", "", "", "extra line with no task name"],
+        ["", "", "", "", "", "", "", "", ""]
+      ]
+    },
+    {
+      "name": "Sample Street",
+      "values": [
+        ["Job notes", "See binder on site"],
+        ["Open", 2, "Done", 0],
+        ["Task", "Who", "% done", "Paint", "Deadline", "Added", "Payroll line", "Done date", "Notes", "Spare"],
+        ["Kitchen cabinets", "Painter A", "75%", "Cabinets: enamel · Example White SW 0000", "2026-10-08", "9/22/2026", "", "", "Sand first"],
+        ["", "", "", "", "", "", "", "", ""],
+        ["Bedroom 2", "Painter B", 0, "Walls: eggshell · Sample Beige SW 0000 | Ceilings: flat", "", "2026-09-25", "", "", ""]
+      ]
+    },
+    {
+      "name": "Placeholder Rd",
+      "values": [
+        ["Open", 1, "Done", 0],
+        ["Task", "Who", "% done", "Paint", "Deadline", "Added", "Payroll line", "Done date", "Notes"],
+        ["Front door", "Painter A", 0, "Door: semi-gloss · Example Black SW 0000", "9/15/2026", "9/1/2026", "", "", ""],
+        ["", "", "", "", "", "", "", "", "blank spacer"],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["", "", "", "", "", "", "", "", ""],
+        ["Side gate", "Painter B", 0.5, "Gate: exterior satin · Sample Gray SW 0000", "10/12/2026", "9/28/2026", "", "", "Row 21 task"]
+      ]
+    },
+    {
+      "name": "Summary",
+      "values": [
+        ["House", "Open", "Done"],
+        ["Example Ave", 3, 1]
+      ]
+    },
+    {
+      "name": "How this works",
+      "values": [
+        ["Read me"],
+        ["Each house has its own tab."]
+      ]
+    },
+    {
+      "name": "_Lists",
+      "values": [
+        ["Who"],
+        ["Painter A"],
+        ["Painter B"],
+        ["Owner"]
+      ]
+    },
+    {
+      "name": "History",
+      "values": [
+        ["timestamp", "name", "house", "task", "field", "old value", "new value"]
+      ]
+    }
+  ]
+}
